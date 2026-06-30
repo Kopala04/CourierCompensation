@@ -24,7 +24,7 @@ function calculateLateness(latenessMinutes, baseCompensation, increment) {
 const calculatorOptions = [
   {
     id: 'venue-pickup-late',
-    title: 'Venue Pick Up - Late',
+    title: 'Cancellation + Distance (Venue Pick Up - Late)',
     inputLabel: 'Pick-up distance',
     inputUnit: 'km',
     inputStep: '0.1',
